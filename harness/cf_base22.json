@@ -1,0 +1,222 @@
+{
+ "1": {
+  "tp": 0.022222,
+  "mean_tdr": 30.0,
+  "mean_tpot": 0.0,
+  "dist": 0.0,
+  "norm_tp": 0.0,
+  "norm_c": 1.0,
+  "normalized_score": 0.5,
+  "points": 500.000003
+ },
+ "2": {
+  "tp": 0.005755,
+  "mean_tdr": 126.158679,
+  "mean_tpot": 0.0,
+  "dist": 0.0,
+  "norm_tp": 0.0,
+  "norm_c": 1.0,
+  "normalized_score": 0.5,
+  "points": 500.0
+ },
+ "3": {
+  "tp": 0.004545,
+  "mean_tdr": 1329.849832,
+  "mean_tpot": 61.537533,
+  "dist": 0.577735,
+  "norm_tp": 0.670259,
+  "norm_c": 0.500568,
+  "normalized_score": 0.500568,
+  "points": 500.567967
+ },
+ "4": {
+  "tp": 0.054093,
+  "mean_tdr": 463.931201,
+  "mean_tpot": 112.104327,
+  "dist": 1.511359,
+  "norm_tp": 0.425794,
+  "norm_c": 0.944325,
+  "normalized_score": 0.788766,
+  "points": 788.765549
+ },
+ "5": {
+  "tp": 0.887084,
+  "mean_tdr": 1498.246312,
+  "mean_tpot": 84.425933,
+  "dist": 3.839013,
+  "norm_tp": 0.261728,
+  "norm_c": 0.997734,
+  "normalized_score": 0.408929,
+  "points": 408.928853
+ },
+ "6": {
+  "tp": 0.698281,
+  "mean_tdr": 3103.533589,
+  "mean_tpot": 54.767311,
+  "dist": 5.145047,
+  "norm_tp": 0.323576,
+  "norm_c": 0.992047,
+  "normalized_score": 0.390423,
+  "points": 390.423207
+ },
+ "7": {
+  "tp": 0.014536,
+  "mean_tdr": 860.122989,
+  "mean_tpot": 65.798854,
+  "dist": 0.342371,
+  "norm_tp": 0.424736,
+  "norm_c": 0.914785,
+  "normalized_score": 0.914785,
+  "points": 914.785091
+ },
+ "8": {
+  "tp": 0.012364,
+  "mean_tdr": 1086.885839,
+  "mean_tpot": 150.7888,
+  "dist": 1.660258,
+  "norm_tp": 0.700503,
+  "norm_c": 0.84747,
+  "normalized_score": 0.810728,
+  "points": 810.728201
+ },
+ "9": {
+  "tp": 0.004385,
+  "mean_tdr": 5726.290775,
+  "mean_tpot": 0.0,
+  "dist": 9.335691,
+  "norm_tp": 0.959286,
+  "norm_c": 0.724223,
+  "normalized_score": 0.735976,
+  "points": 735.975857
+ },
+ "10": {
+  "tp": 0.007628,
+  "mean_tdr": 182522.589785,
+  "mean_tpot": 101.171245,
+  "dist": 143.985189,
+  "norm_tp": 0.99421,
+  "norm_c": 0.629746,
+  "normalized_score": 0.684415,
+  "points": 684.415305
+ },
+ "11": {
+  "tp": 7e-06,
+  "mean_tdr": 32780482.884393,
+  "mean_tpot": 16199.089335,
+  "dist": 0.0,
+  "norm_tp": 0.000371,
+  "norm_c": 1.0,
+  "normalized_score": 0.500185,
+  "points": 500.185382
+ },
+ "12": {
+  "tp": 2.4e-05,
+  "mean_tdr": 1253095.784814,
+  "mean_tpot": 775.836191,
+  "dist": 5.511062,
+  "norm_tp": 0.807921,
+  "norm_c": 0.0,
+  "normalized_score": 0.799842,
+  "points": 799.842108
+ },
+ "13": {
+  "tp": 0.026879,
+  "mean_tdr": 1670.232309,
+  "mean_tpot": 75.657212,
+  "dist": 2.59585,
+  "norm_tp": 0.685816,
+  "norm_c": 0.846295,
+  "normalized_score": 0.725936,
+  "points": 725.93568
+ },
+ "14": {
+  "tp": 0.003564,
+  "mean_tdr": 192.489397,
+  "mean_tpot": 186.96231,
+  "dist": 0.176642,
+  "norm_tp": 0.210323,
+  "norm_c": 0.795876,
+  "normalized_score": 0.415267,
+  "points": 415.266866
+ },
+ "15": {
+  "tp": 9e-06,
+  "mean_tdr": 19297377.763948,
+  "mean_tpot": 0.0,
+  "dist": 90.914142,
+  "norm_tp": 0.982404,
+  "norm_c": 0.495847,
+  "normalized_score": 0.714798,
+  "points": 714.797617
+ },
+ "16": {
+  "tp": 0.029552,
+  "mean_tdr": 41824.029198,
+  "mean_tpot": 102.623939,
+  "dist": 35.318191,
+  "norm_tp": 0.973511,
+  "norm_c": 0.911803,
+  "normalized_score": 0.972277,
+  "points": 972.276952
+ },
+ "17": {
+  "tp": 0.00052,
+  "mean_tdr": 18893269.843342,
+  "mean_tpot": 34534.479575,
+  "dist": 1015.390692,
+  "norm_tp": 0.986656,
+  "norm_c": 0.688449,
+  "normalized_score": 0.888248,
+  "points": 888.247839
+ },
+ "18": {
+  "tp": 9e-06,
+  "mean_tdr": 17713632.837055,
+  "mean_tpot": 0.0,
+  "dist": 139.58672,
+  "norm_tp": 0.991025,
+  "norm_c": 0.811621,
+  "normalized_score": 0.915675,
+  "points": 915.675212
+ },
+ "19": {
+  "tp": 0.65509,
+  "mean_tdr": 175.128201,
+  "mean_tpot": 255.501283,
+  "dist": 4.063096,
+  "norm_tp": 0.875386,
+  "norm_c": 0.999902,
+  "normalized_score": 0.875386,
+  "points": 875.385647
+ },
+ "20": {
+  "tp": 0.005607,
+  "mean_tdr": 1250.398136,
+  "mean_tpot": 347.398863,
+  "dist": 0.892425,
+  "norm_tp": 0.995271,
+  "norm_c": 0.998693,
+  "normalized_score": 0.997393,
+  "points": 997.392631
+ },
+ "21": {
+  "tp": 0.01246,
+  "mean_tdr": 35464.061392,
+  "mean_tpot": 0.0,
+  "dist": 148.517898,
+  "norm_tp": 0.991521,
+  "norm_c": 0.949101,
+  "normalized_score": 0.970311,
+  "points": 970.311364
+ },
+ "22": {
+  "tp": 36.714964,
+  "mean_tdr": 1858.0,
+  "mean_tpot": 8.002049,
+  "dist": 246.649947,
+  "norm_tp": 0.840889,
+  "norm_c": 0.996917,
+  "normalized_score": 0.918903,
+  "points": 918.903143
+ }
+}

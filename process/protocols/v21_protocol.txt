@@ -1,0 +1,23 @@
+#1: OK [15ms, 29MB]: points 500.0000027586 tp=0.022222 mean_tdr=30.000000 mean_tpot=0.000000 dist=0.000000 norm_tp=0.000000 norm_c=1.000000 normalized_score=0.500000 points=500.000003
+#2: OK [31ms, 29MB]: points 500.0 tp=0.005755 mean_tdr=126.158679 mean_tpot=0.000000 dist=0.000000 norm_tp=0.000000 norm_c=1.000000 normalized_score=0.500000 points=500.000000
+#3: OK [3703ms, 109MB]: points 500.5679669212 tp=0.004418 mean_tdr=1329.849832 mean_tpot=61.933452 dist=0.577735 norm_tp=0.608510 norm_c=0.500568 normalized_score=0.500568 points=500.567967
+#4: OK [3750ms, 157MB]: points 799.7774969207 tp=0.058023 mean_tdr=463.931201 mean_tpot=83.039614 dist=1.511359 norm_tp=0.462500 norm_c=0.944325 normalized_score=0.799777 points=799.777497
+#5: OK [3015ms, 76MB]: points 484.9027503663 tp=1.200724 mean_tdr=1497.257317 mean_tpot=63.168944 dist=3.835818 norm_tp=0.356695 norm_c=0.997736 normalized_score=0.484903 points=484.902750
+#6: OK [2796ms, 77MB]: points 382.3982577804 tp=0.679638 mean_tdr=3101.695901 mean_tpot=56.974721 dist=5.141408 norm_tp=0.314659 norm_c=0.992053 normalized_score=0.382398 points=382.398258
+#7: OK [3765ms, 174MB]: points 922.7060179829 tp=0.009621 mean_tdr=860.122989 mean_tpot=63.174151 dist=0.310547 norm_tp=0.239434 norm_c=0.922706 normalized_score=0.922706 points=922.706018
+#8: OK [3546ms, 109MB]: points 810.6765539761 tp=0.012364 mean_tdr=1087.252350 mean_tpot=150.765329 dist=1.660997 norm_tp=0.700500 norm_c=0.847402 normalized_score=0.810677 points=810.676554
+#9: OK [3750ms, 93MB]: points 735.9246199777 tp=0.004382 mean_tdr=5726.290775 mean_tpot=0.000000 dist=9.335691 norm_tp=0.958261 norm_c=0.724223 normalized_score=0.735925 points=735.924620
+#10: OK [3765ms, 109MB]: points 684.4484391295 tp=0.007629 mean_tdr=182521.173882 mean_tpot=87.667389 dist=143.983405 norm_tp=0.994405 norm_c=0.629750 normalized_score=0.684448 points=684.448439
+#11: OK [15ms, 45MB]: points 500.185382213 tp=0.000007 mean_tdr=32780482.884393 mean_tpot=16199.089335 dist=0.000000 norm_tp=0.000371 norm_c=1.000000 normalized_score=0.500185 points=500.185382
+#12: OK [31ms, 77MB]: points 803.7101293604 tp=0.000024 mean_tdr=1253095.784814 mean_tpot=476.979482 dist=3.398849 norm_tp=0.809373 norm_c=0.243069 normalized_score=0.803710 points=803.710129
+#13: OK [2250ms, 77MB]: points 726.6960733716 tp=0.026910 mean_tdr=1669.941409 mean_tpot=77.715839 dist=2.600076 norm_tp=0.686913 norm_c=0.846045 normalized_score=0.726696 points=726.696073
+#14: OK [2015ms, 77MB]: points 415.2668658781 tp=0.003564 mean_tdr=192.489397 mean_tpot=186.962310 dist=0.176642 norm_tp=0.210323 norm_c=0.795876 normalized_score=0.415267 points=415.266866
+#15: OK [3734ms, 142MB]: points 714.4784335077 tp=0.000009 mean_tdr=19297396.252780 mean_tpot=0.000000 dist=90.914230 norm_tp=0.981696 norm_c=0.495846 normalized_score=0.714478 points=714.478434
+#16: OK [3781ms, 110MB]: points 980.1079585651 tp=0.029770 mean_tdr=41823.998799 mean_tpot=79.282256 dist=35.316310 norm_tp=0.981502 norm_c=0.911808 normalized_score=0.980108 points=980.107959
+#17: OK [3718ms, 157MB]: points 889.9319258402 tp=0.000521 mean_tdr=18892775.356948 mean_tpot=25337.724725 dist=1011.900561 norm_tp=0.988642 norm_c=0.689520 normalized_score=0.889932 points=889.931926
+#18: OK [3734ms, 141MB]: points 915.9816181752 tp=0.000009 mean_tdr=17713632.531331 mean_tpot=0.000000 dist=139.586718 norm_tp=0.991553 norm_c=0.811621 normalized_score=0.915982 points=915.981618
+#19: OK [3406ms, 73MB]: points 919.5303397253 tp=0.687432 mean_tdr=167.708415 mean_tpot=182.336100 dist=2.613196 norm_tp=0.919530 norm_c=0.999937 normalized_score=0.919530 points=919.530340
+#20: OK [3156ms, 109MB]: points 997.1945337717 tp=0.005607 mean_tdr=1252.115354 mean_tpot=387.446515 dist=1.110581 norm_tp=0.995271 norm_c=0.998373 normalized_score=0.997195 points=997.194534
+#21: OK [3796ms, 94MB]: points 969.4752201417 tp=0.012441 mean_tdr=35456.649136 mean_tpot=0.000000 dist=148.486648 norm_tp=0.989838 norm_c=0.949112 normalized_score=0.969475 points=969.475220
+#22: OK [3703ms, 74MB]: points 955.1177312398 tp=39.863087 mean_tdr=1858.000000 mean_tpot=6.008085 dist=246.649938 norm_tp=0.913318 norm_c=0.996917 normalized_score=0.955118 points=955.117731
+

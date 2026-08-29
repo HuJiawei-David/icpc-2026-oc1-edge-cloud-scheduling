@@ -1,0 +1,32 @@
+# --- build artifacts (regenerable: see harness/README.md) ---
+*.o
+*.out
+*.dSYM/
+harness/d1[0-9]
+harness/d2[0-9]*
+harness/v[0-9]*s
+harness/v[0-9]*sbin
+harness/g1[0-9]
+harness/g2[0-9]
+harness/fuzzcrash
+harness/*asan*
+!harness/*.py
+!harness/*.json
+!harness/*.md
+
+# --- python ---
+__pycache__/
+*.py[cod]
+
+# --- run logs / scratch ---
+*.err
+*.log
+scratch/
+
+# --- macOS ---
+.DS_Store
+
+# --- NOT redistributable: problem statement is (c) Codeforces / problem authors ---
+problem_statement.txt
+*Codeforces*.html
+*_files/

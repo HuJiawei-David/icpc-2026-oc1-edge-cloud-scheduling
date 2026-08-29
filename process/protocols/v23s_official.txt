@@ -1,0 +1,8 @@
+#5: OK [5984ms, 188MB] 485.175910
+#6: OK [9000ms, 189MB] 385.521462
+#8: OK [2078ms, 205MB] 833.935011
+#12: OK [3031ms, 189MB] 803.853469
+#13: OK [2031ms, 189MB] 715.822742
+#14: OK [2046ms, 93MB] 366.432807
+#19: OK [11703ms, 202MB] 918.684307
+(abbrev; full text in operator paste, C1 answer — deltas below)
