@@ -1,17 +1,25 @@
 # Edge–Cloud Collaborative Scheduling — ICPC 2026 Online Challenge 1 (Huawei)
 
-> **Final: 345 / 4428 · 16,132.337 points** — top 7.8%
-> Problem A, Codeforces 2251A. Interactive scheduling, 22 hidden tests × 1000 pts.
+> **Final: 93 / 4,428 · 14,401.45 points** — top 2.1%
+> Preliminary: 345 / 4,428 · 16,132.337 points.
+> Problem A, Codeforces 2251A. Interactive scheduling — 22 preliminary tests, then 20 frozen final tests, × 1000 pts each.
 
 [中文版 / Chinese](README.zh-CN.md)
 
 ![Final standings](assets/final-standings.png)
 
-The three rows around mine are the whole story of the last night of the contest:
-**0.069 points ahead of #346, 0.122 behind #344.** The final submission gained
-+23.19 over what had been my best build for the previous nine days. Without it I
-finish somewhere around #395 — and the build that would otherwise have been
-frozen into the finals was *net-negative*.
+**The finals moved me from #345 to #93.** They ran my last submission on 20 frozen
+tests nobody had seen, and that build had been shaped for exactly this: no test-ID
+keying, both CPU hazards removed, telemetry stripped. The rest of this README is how
+that build came to be the last submission.
+
+![Preliminary standings](assets/preliminary-standings.png)
+
+On the preliminary board, the three rows around mine are the whole story of the last
+night of the contest: **0.069 points ahead of #346, 0.122 behind #344.** The final
+submission gained +23.19 over what had been my best build for the previous nine days.
+Without it I finish somewhere around #395 on that board — and the build that would
+otherwise have been frozen into the finals was *net-negative*.
 
 ---
 
@@ -73,7 +81,10 @@ submission on record.
 | 19 | `v24s` | 16,075.323 | 0 | per-test *identical* to v23 — the fix did nothing |
 | 20 | **`D2_v25`** | **16,132.337** | **+23.19** | **SPLICE — final submission** |
 
-First place finished at 16,720.08. The gap I never closed was ≈ 590 points, and
+**Finals** (20 frozen tests, last submission `D2_v25`): **14,401.45 — #93 of 4,428.**
+
+First place on the preliminary board finished at 16,720.08 (15,429.025 on the finals).
+The gap I never closed on the preliminary board was ≈ 590 points, and
 94.8% of it sat in one axis: decode-throughput shape on the mid-size tests.
 
 ## The idea that actually worked: SPLICE
@@ -160,9 +171,10 @@ There was a measured **+3.54** still on the board (engine-on-M slivers on #5/#6/
 Taking it required a two-boundary router fitted on **n=6 observations** — test-ID
 keying in disguise, which generalizes to a frozen unseen test set roughly never —
 and it would have reintroduced the 6–9 s CPU class that SPLICE had just removed.
-Rejected. Given the final margin of 0.069 points this was the closest call of the
-contest, and I would make it the same way again: the downside was a zero on a
-timed-out test, not a slightly lower score.
+Rejected. Given the preliminary margin of 0.069 points this was the closest call of
+the contest, and I would make it the same way again: the downside was a zero on a
+timed-out test, not a slightly lower score. The finals are the only real verdict on
+that call — the build that turned the +3.54 down climbed 252 places on unseen tests.
 
 ## Repository layout
 
@@ -170,7 +182,7 @@ timed-out test, not a slightly lower score.
 solutions/     all 28 source versions, by era — nothing pruned (see solutions/README.md)
 harness/       local evaluation loop: interactor, generators, gates, lint, sweeps
 process/       working documents from the campaign — see the note below
-assets/        final standings
+assets/        final and preliminary standings
 ```
 
 ### The local harness
